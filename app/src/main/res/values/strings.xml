@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">Catatan Keuangan</string>
+    
+    <!-- Main Screen -->
+    <string name="total_income">Total Pemasukan</string>
+    <string name="total_expense">Total Pengeluaran</string>
+    <string name="balance">Saldo</string>
+    <string name="transactions">transaksi</string>
+    <string name="no_transactions">Belum ada transaksi</string>
+    <string name="tap_to_add">Tekan + untuk menambah transaksi pertama</string>
+    
+    <!-- Filter -->
+    <string name="filter_all">Semua</string>
+    <string name="filter_today">Hari Ini</string>
+    <string name="filter_this_week">Minggu Ini</string>
+    <string name="filter_this_month">Bulan Ini</string>
+    
+    <!-- Transaction Form -->
+    <string name="add_transaction">Tambah Transaksi</string>
+    <string name="edit_transaction">Edit Transaksi</string>
+    <string name="transaction_type">Jenis Transaksi</string>
+    <string name="expense">Pengeluaran</string>
+    <string name="income">Pemasukan</string>
+    <string name="amount">Jumlah (Rp)</string>
+    <string name="amount_hint">0</string>
+    <string name="description">Keterangan</string>
+    <string name="description_hint">Contoh: Makan siang di restoran</string>
+    <string name="category">Kategori</string>
+    <string name="transaction_date">Tanggal Transaksi</string>
+    <string name="recurring_transaction">Transaksi berulang</string>
+    
+    <!-- Categories -->
+    <string name="category_food">Makanan &amp; Minuman</string>
+    <string name="category_transport">Transportasi</string>
+    <string name="category_shopping">Belanja</string>
+    <string name="category_entertainment">Hiburan</string>
+    <string name="category_health">Kesehatan</string>
+    <string name="category_other">Lainnya</string>
+    
+    <!-- Buttons -->
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    
+    <!-- Messages -->
+    <string name="transaction_saved">Transaksi berhasil disimpan!</string>
+    <string name="transaction_updated">Transaksi berhasil diperbarui!</string>
+    <string name="transaction_deleted">Transaksi berhasil dihapus!</string>
+    <string name="confirm_delete">Hapus transaksi ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    
+    <!-- Validation -->
+    <string name="error_amount">Jumlah harus diisi</string>
+    <string name="error_description">Keterangan harus diisi</string>
+    <string name="error_invalid_amount">Jumlah harus lebih dari 0</string>
+    
+    <!-- Date -->
+    <string name="today">Hari Ini</string>
+    <string name="yesterday">Kemarin</string>
+    <string name="tomorrow">Besok</string>
+</resources>
